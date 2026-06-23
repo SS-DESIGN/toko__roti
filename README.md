@@ -1,3 +1,10 @@
+Anggota Kelompok
+1. Sarah Falia (141241004)
+2. Miftahul Alya (141241016)
+3. Safa Nurlila (141241017)
+4. Nabila Fairuz (141241033)
+5. Salma Hasna (141241039)
+   
 <p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
 
 <p align="center">
